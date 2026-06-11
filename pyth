@@ -1,0 +1,19 @@
+# 1. Неиспользуемая переменная
+unused = 42
+
+# 2. Файл не закрыт
+f = open("test.txt", "w")
+
+# 3. Опасное значение по умолчанию
+def add_item(item, lst=[]):
+    lst.append(item)
+    return lst
+
+# 4. Пустой return
+def empty():
+    return
+
+# 5. Сравнение с None через ==
+value = None
+if value == None:
+    print("error")
